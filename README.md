@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner animado (substitua pela sua imagem se quiser) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=Ol%C3%A1,%20me%20chamo%20Cleyton%20Gabriel!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Dados%20em%20Forma%C3%A7%C3%A3o&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/banner.svg" width="100%" alt="Banner Cleyton Gabriel"/>
 
 <!-- Animação de digitação -->
 <a href="https://git.io/typing-svg">
