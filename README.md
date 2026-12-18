@@ -1,24 +1,178 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=2260ff&height=120&section=header"/>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=0541ff&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Cleyton+Arruda;Be+Welcome!+:%29)](https://git.io/typing-svg) 
+<!-- Banner animado (substitua pela sua imagem se quiser) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=200&section=header&text=Ol%C3%A1,%20me%20chamo%20Cleyton%20Gabriel!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Dados%20em%20Forma%C3%A7%C3%A3o&descAlignY=58&descSize=18" width="100%"/>
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=cleytonarruda237&show_icons=true&count_private=true&hide_border=true&title_color=3e78ff&icon_color=3e78ff&text_color=c9d1d9&bg_color=0d1117" alt="Cleyton Arruda github stats"/> 
-  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=cleytonarruda237&layout=compact&hide_border=true&title_color=3e78ff&text_color=3e78ff&bg_color=0d1117" />
+<!-- Animação de digitação -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+%F0%9F%8E%93;Foco+em+An%C3%A1lise+de+Dados+%F0%9F%93%8A;Excel+%7C+Power+BI+%7C+SQL+%7C+Python+%7C+R+%F0%9F%9A%80;Transformando+dados+em+insights+%F0%9F%92%A1" alt="Typing SVG" />
+</a>
+
 </div>
 
-<div align="center">  
-<a href="https://www.instagram.com/cley__gabriel?dlrf=d2M0MDlyanE0NXBx" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-</div> 
+<br/>
 
-<hr>
- 
-### Main skills:
-![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
- 
-### AI Tools & Assistants:
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2&labelColor=0D1117)&nbsp;
- 
+<!-- Divisor estilizado -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0541ff&height=120&section=footer"/>
+## 🧭 Sobre Mim
 
+<div align="center">
+
+|  |  |
+|:---:|:---|
+| 🎓 | Estudante de **Análise e Desenvolvimento de Sistemas** |
+| 📊 | Foco em **Análise de Dados** e **Business Intelligence** |
+| 💡 | Apaixonado por transformar dados em **decisões estratégicas** |
+| 🌱 | Sempre aprendendo novas ferramentas e metodologias |
+| 📍 | Cajamar - SP, Brasil. |
+
+</div>
+
+<br/>
+
+## 🛠️ Stack & Ferramentas
+
+<div align="center">
+
+### 📊 Análise & Visualização
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
+
+### 💻 Linguagens & Bancos de Dados
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+
+</div>
+
+<br/>
+
+## 📈 Nível de Domínio
+
+<table align="center">
+  <tr>
+    <td width="180"><b>📊 Excel Avançado</b></td>
+    <td>
+      <img src="https://geps.dev/progress/95?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb" alt="95%" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>📈 Power BI Avançado</b></td>
+    <td>
+      <img src="https://geps.dev/progress/90?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb" alt="90%" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗄️ SQL Avançado</b></td>
+    <td>
+      <img src="https://geps.dev/progress/90?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb" alt="90%" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🐍 Python</b></td>
+    <td>
+      <img src="https://geps.dev/progress/80?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb" alt="80%" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>📐 R</b></td>
+    <td>
+      <img src="https://geps.dev/progress/75?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb" alt="75%" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Divisor estilizado -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## 🚀 Projetos em Destaque
+
+<div align="center">
+
+<a href="#">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cleytonarruda237&repo=seu-repo-1&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</a>
+<a href="#">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cleytonarruda237&repo=seu-repo-2&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</a>
+
+</div>
+
+> 🔹 *Em construção — em breve novos projetos de análise de dados, dashboards e automações!*
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## 📚 No Momento Estou Aprendendo
+
+<div align="center">
+
+| 🤖 Machine Learning | 📐 Estatística Aplicada | ⚙️ Data Engineering | 📖 Data Storytelling |
+|:---:|:---:|:---:|:---:|
+| Em estudo | Em estudo | Explorando | Praticando |
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=cleytonarruda237&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cleytonarruda237&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=cleytonarruda237&theme=tokyonight&hide_border=true&background=0D1117" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=cleytonarruda237&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+
+</div>
+
+<br/>
+
+
+## 📫 Vamos Conversar?
+
+<div align="center">
+
+<a href="https://linkedin.com/in/cleyton-arruda-967579446">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:cleytonarruda237@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/cleytonarruda237">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### ✨ Frase que me inspira
+
+> *"Sem dados, você é apenas mais uma pessoa com uma opinião."*
+> 
+> — **W. Edwards Deming**
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=120&section=footer"/>
+
+<div align="center">
+  <i>⭐ Obrigado pela visita! Sinta-se à vontade para explorar meus repositórios.</i>
+</div>
