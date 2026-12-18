@@ -16,7 +16,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 🧭 Sobre Mim
-
+<br/>
 <div align="center">
 
 |  |  |
@@ -31,8 +31,50 @@
 
 <br/>
 
+## 🎓 Formação Acadêmica
+
+<br/>
+<div align="center">
+
+| 🎓 Curso | 🏫 Instituição | 📌 Status |
+|:---|:---|:---:|
+| **Análise e Desenvolvimento de Sistemas** | Faculdade Anhanguera | 🟢 Último semestre |
+
+</div>
+
+<br/>
+
+## 📜 Certificações
+
+<div align="center">
+
+**6 certificações concluídas • 51 horas de estudo**
+
+<br/>
+
+<img src="https://img.shields.io/badge/Udemy-5%20cursos-A435F0?style=for-the-badge&logo=udemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/DIO-1%20curso-E91E63?style=for-the-badge&logo=dio&logoColor=white"/>
+
+</div>
+
+<br/>
+
+| 🏅 Certificação | 🏢 Plataforma | ⏱️ Carga | 📅 Conclusão | 🔗 |
+|:---|:---:|:---:|:---:|:---:|
+| **Banco de Dados SQL do Zero ao Avançado + Projetos Reais** | Udemy | 8h | Dez/2026 | [Certificado](https://ude.my/UC-1bd987c4-6bb0-4ea0-89f6-d1b9428d225c) |
+| **Power BI Completo — Do Básico ao Avançado** | Udemy | 10h | Dez/2026 | [Certificado](https://ude.my/UC-90397a25-53d3-4a08-9764-b705ae86d728) |
+| **Criando Agentes de Tratamento de Dados** | DIO | 1h | Dez/2026 | Código `TUHQ792Q` |
+| **Microsoft Excel — Do Básico ao Avançado (Curso Completo)** | Udemy | 11,5h | Fev/2026 | [Certificado](https://ude.my/UC-b8f487c7-dd35-48ca-9ccd-326f438c415a) |
+| **Web Design: Sites com PHP, HTML, CSS e JavaScript** | Udemy | 13h | Jan/2026 | [Certificado](https://ude.my/UC-b9474bd2-05e3-4a35-988a-3f8c5166fcd5) |
+| **Montagem e Manutenção de Computador do ZERO** | Udemy | 7,5h | Jun/2025 | [Certificado](https://ude.my/UC-8cd37200-6430-49c1-8fd7-5f49f8345991) |
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 ## 🛠️ Stack & Ferramentas
 
+<br/>
 <div align="center">
 
 ### 📊 Análise & Visualização
@@ -50,6 +92,7 @@
 
 ## 📈 Nível de Domínio
 
+<br/>
 <table align="center">
   <tr>
     <td width="180"><b>📊 Excel Avançado</b></td>
@@ -90,6 +133,7 @@
 
 ## 🚀 Projetos em Destaque
 
+<br/>
 <div align="center">
 
 <a href="#">
@@ -101,6 +145,7 @@
 
 </div>
 
+<br/>
 > 🔹 *Em construção — em breve novos projetos de análise de dados, dashboards e automações!*
 
 <br/>
@@ -109,6 +154,7 @@
 
 ## 📚 No Momento Estou Aprendendo
 
+<br/>
 <div align="center">
 
 | 🤖 Machine Learning | 📐 Estatística Aplicada | ⚙️ Data Engineering | 📖 Data Storytelling |
@@ -140,6 +186,7 @@
 
 <br/>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 📫 Vamos Conversar?
 
